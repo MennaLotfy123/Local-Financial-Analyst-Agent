@@ -1,5 +1,5 @@
 
-Local Financial Analyst Agent 🤖📊
+Local Financial Analyst Agent 
 
 A private, secure local AI system built to read financial PDFs and automatically format them into elegant corporate Excel spreadsheets. This system also contains an interactive, multilingual chat window.
 
